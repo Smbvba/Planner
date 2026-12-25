@@ -1,0 +1,15 @@
+{
+  "name": "Werfplanning Tool",
+  "short_name": "Werfplanning",
+  "description": "Werfplanning, uren, verlof, materialen en offertes voor Schalley Michel",
+  "lang": "nl-BE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#ff7a00",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
